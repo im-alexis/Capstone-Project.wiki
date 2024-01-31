@@ -1,1 +1,3 @@
-Welcome to the Capstone-Project wiki!
+Welcome to our Senior Design Wiki!
+
+The software team is tasked with developing both the front end and back end components of the system, culminating in the creation of a comprehensive web application. The front end will focus on crafting a user-friendly interface accessible from any device with an internet connection. It will feature intuitive controls, neat graphical representations of plant data, and customizable settings to meet individual user preferences. On the other hand, the back end will handle data processing, storage, and communication between the hardware components and the user interface. This includes connecting sensor data to the web application, managing user accounts, and ensuring the reliability of communication protocols. Together, these elements will form a robust web application that provides users with real-time monitoring of their plants' health and automated watering control.
